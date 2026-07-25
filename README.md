@@ -2,9 +2,9 @@
 
 Final submission package for a continuous 2D predator-prey ecosystem in which both species learn decentralized policies through multi-agent reinforcement learning.
 
-[![Predator-prey simulation demonstration](assets/demo-preview.gif)](https://github.com/Han-chh/Pred-Prey-Simulation-System--MARL-based/raw/refs/heads/main/presentation%20video.mp4)
+[![Predator-prey simulation demonstration](assets/demo-preview.gif)](https://han-chh.github.io/Pred-Prey-Simulation-System--MARL-based/)
 
-**[▶ Watch the full 10-minute presentation video](https://github.com/Han-chh/Pred-Prey-Simulation-System--MARL-based/raw/refs/heads/main/presentation%20video.mp4)** — click the animated preview or this link to play the original MP4 directly.
+**[▶ Watch the full 10-minute presentation video](https://han-chh.github.io/Pred-Prey-Simulation-System--MARL-based/)** — click the animated preview or this link to open the browser player. The original 4K MP4 remains available in the repository through Git LFS.
 
 The project combines:
 
@@ -58,6 +58,10 @@ The paper gives the full methodology, equations, figures, interpretation, limita
 ├── LICENSE
 ├── assets/
 │   └── demo-preview.gif
+├── docs/
+│   ├── index.html
+│   ├── poster.jpg
+│   └── presentation.mp4             # browser-streamable 720p edition
 ├── Paper/
 │   ├── Co-Evolutionary Dynamics and Emergent Behaviors in a
 │   │   Multi-Agent Reinforce Learning Predator–Prey System.docx
