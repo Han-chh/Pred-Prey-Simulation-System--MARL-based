@@ -1,0 +1,16 @@
+{
+  "doneReason": "extinction",
+  "steps": 6598,
+  "finalPrey": 0,
+  "finalPred": 11,
+  "meanPreyEnergy": 108.92466631768549,
+  "meanPredEnergy": 132.29228064890188,
+  "totalPreyBirths": 4,
+  "totalPredBirths": 1,
+  "totalPreyDeaths": 34,
+  "totalPredDeaths": 0,
+  "lungeRatePredPerK": 0,
+  "lungeRatePreyPerK": 0,
+  "lungeAvgTimePred": 0,
+  "lungeAvgTimePrey": 0
+}

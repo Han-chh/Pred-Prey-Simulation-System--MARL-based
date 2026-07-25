@@ -1,0 +1,10 @@
+{
+  "model": "4M",
+  "episodes": 10,
+  "extinctionRate": 1,
+  "avgExtinctionStep": 4733.2,
+  "avgLungeRatePredPerK": 97.36705483667627,
+  "avgLungeRatePreyPerK": 0,
+  "avgLungeTimePred": 0,
+  "avgLungeTimePrey": 0
+}

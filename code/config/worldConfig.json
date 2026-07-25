@@ -1,0 +1,146 @@
+{
+    "world": {
+        "width": 8300,
+        "height": 6000,
+        "fps": 60,
+        "grid_size": 200
+    },
+    "population": {
+        "initial_prey": 30,
+        "initial_predators": 10
+    },
+    "energy": {
+        "max_energy": 500,
+        "starvation_threshold": 0,
+        "prey": {
+            "base_energy": 60,
+            "initial_min": 50,
+            "initial_max": 70
+        },
+        "predator": {
+            "base_energy": 100,
+            "initial_min": 80,
+            "initial_max": 150
+        },
+        "decay": {
+            "I": 0.3,
+            "M_prey": 0.005,
+            "M_predator": 0.005
+        }
+    },
+    "lunge": {
+        "prey": {
+            "f_base": 6.0,
+            "C_base": 0.05,
+            "k": 0.1,
+            "E_decay": 0.05,
+            "t_max_base": 4.0,
+            "t_max_energy_coeff": 0.010
+        },
+        "predator": {
+            "f_base": 10.5,
+            "C_base": 0.1,
+            "k": 0.8,
+            "E_decay": 0.1,
+            "t_max_base": 0.8,
+            "t_max_energy_coeff": 0.005
+        }
+    },
+    "speed": {
+        "v_min_prey": 15,
+        "v_min_predator": 18,
+        "multiplier": 1.5,
+        "min_threshold": 0.0001,
+        "base_prey": 15,
+        "base_predator": 18,
+        "f": 2.0
+    },
+    "turning": {
+        "prey": {
+            "tau_turn": 0.35,
+            "omega_max": 6.0,
+            "eps": 1e-6
+        },
+        "predator": {
+            "tau_turn": 0.45,
+            "omega_max": 5.0,
+            "eps": 1e-6
+        }
+    },
+    "turning_fallback": {
+        "prey": {
+            "turn_epsilon": 0.06,
+            "lunge_gate": 0.2,
+            "perlin_turn_amp": 1.2,
+            "perlin_freq": 0.12,
+            "v_min_move": 0.15,
+            "fallback_max_beta": 0.8,
+            "debug": false
+        },
+        "predator": {
+            "turn_epsilon": 0.05,
+            "lunge_gate": 0.2,
+            "perlin_turn_amp": 0.9,
+            "perlin_freq": 0.1,
+            "v_min_move": 0.2,
+            "fallback_max_beta": 0.7,
+            "debug": false
+        }
+    },
+    "death": {
+        "threshold": 0
+    },
+    "vision": {
+        "a_prey": 600,
+        "a_predator": 400,
+        "f": 10.0
+    },
+    "reproduction": {
+        "D_max": 200,
+        "E_min": 50,
+        "energy_percentage": 0.4,
+        "f_ER": 0.05,
+        "A": 0.2,
+        "prey": {
+            "P_base": 1.0,
+            "max_reproducing_probability": 0.9,
+            "check_interval": 4.0,
+            "cooldown": 4.0,
+            "mu": 170,
+            "sigma": 50
+        },
+        "predator": {
+            "P_base": 1.0,
+            "max_reproducing_probability": 0.7,
+            "check_interval": 4.0,
+            "cooldown": 4.0,
+            "mu": 200,
+            "sigma": 120
+        }
+    },
+    "food": {
+        "initial_count": 3,
+        "radius_min": 20,
+        "radius_energy_multiplier": 2.0,
+        "max_energy": 1000.0,
+        "min_energy": 100,
+        "death_threshold": 20,
+        "lifetime": 10,
+        "spawn_interval_min": 3,
+        "spawn_interval_max": 6.0,
+        "max_count": 87,
+        "consumption_rate": 35.0,
+        "predator_eat_efficiency": 0.7,
+        "energy_variance": 383
+    },
+    "entity": {
+        "minimum_radius": 10,
+        "radius_factor": 2
+    },
+    "wandering": {
+        "SCALE": 0.77,
+        "MAX_ANGLE_CHANGE": 3.12,
+        "VARIANCE": 0.38,
+        "I": 0.55
+    }
+}

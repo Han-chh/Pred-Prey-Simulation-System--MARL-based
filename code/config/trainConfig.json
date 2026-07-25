@@ -1,0 +1,59 @@
+{
+    "version": "1.0",
+    "seed": 42,
+    "description": "Standard MAPPO training configuration for Ecosystem simulation",
+    "env": {
+        "env_name": "Ecosystem-v0",
+        "episode_length": 1000,
+        "num_envs": 8,
+        "num_p": 5,
+        "num_q": 5,
+        "num_k": 3,
+        "predator_obs_dim": 40,
+        "prey_obs_dim": 40
+    },
+    "model": {
+        "hidden_dim": 256,
+        "obs_agent_dim": 40,
+        "action_dim": 3
+    },
+    "hyperparameters": {
+        "actor_lr": 0.0005,
+        "critic_lr": 0.0010,
+        "ppo_epoch": 8,
+        "batch_size": 256,
+        "clip_param": 0.15,
+        "max_grad_norm": 0.7,
+        "entropy_coef": 0.03,
+        "value_loss_coef": 0.5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95
+    },
+    "training": {
+        "total_steps": 24000000,
+        "save_interval": 500,
+        "log_interval": 50,
+        "log_interval_steps": 150000,
+        "tb_log_interval": 20,
+        "enable_legacy_tags": true,
+        "log_dir": "py_training/training/logs",
+        "model_dir": "py_training/training/checkpoints"
+    },
+    "metrics": {
+        "per_k_steps": 1000,
+        "spin_speed_thresh": 0.2,
+        "spin_omega_thresh": 2.0,
+        "lunge_success_window": 20,
+        "lunge_success_min_gain_frac": 0.2,
+        "lunge_gain_buffer": 1000
+    },
+    "rewards": {
+        "w_survive": 0.15,
+        "r_exist": 1.0,
+        "r_death": -20.0,
+        "w_energy": 1.0,
+        "w_delta_energy": 3.0,
+        "w_repro": 5.0,
+        "w_shaping": 0.4
+    }
+}

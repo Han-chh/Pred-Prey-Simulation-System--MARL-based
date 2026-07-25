@@ -1,0 +1,27 @@
+# Ignore everything by default
+
+# Unignore system/config files
+!.gitignore
+!index.html
+!style.css
+!My todos.md
+!requirements.txt
+
+# Unignore source directories
+!js/
+!js/**
+!config/
+!config/**
+!docs/
+!docs/**
+
+# Unignore Training source
+!py_training/
+!py_training/**
+
+# Ignore large/binary/temp files inside tracked directories
+**/__pycache__/
+**/*.pyc
+
+**/node_modules/
+.DS_Store

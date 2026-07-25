@@ -1,0 +1,16 @@
+{
+  "doneReason": "time_limit",
+  "steps": 20000,
+  "finalPrey": 1,
+  "finalPred": 9,
+  "meanPreyEnergy": 94.85566114170639,
+  "meanPredEnergy": 313.1444009322507,
+  "totalPreyBirths": 346,
+  "totalPredBirths": 1,
+  "totalPreyDeaths": 375,
+  "totalPredDeaths": 2,
+  "lungeRatePredPerK": 0,
+  "lungeRatePreyPerK": 0,
+  "lungeAvgTimePred": 0,
+  "lungeAvgTimePrey": 0
+}

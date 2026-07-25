@@ -1,0 +1,192 @@
+[
+  {
+    "run": 0,
+    "summary": {
+      "doneReason": "extinction",
+      "steps": 13689,
+      "finalPrey": 0,
+      "finalPred": 10,
+      "meanPreyEnergy": 153.80573736692423,
+      "meanPredEnergy": 235.0927233040687,
+      "totalPreyBirths": 74,
+      "totalPredBirths": 2,
+      "totalPreyDeaths": 104,
+      "totalPredDeaths": 2,
+      "lungeRatePredPerK": 0,
+      "lungeRatePreyPerK": 0,
+      "lungeAvgTimePred": 0,
+      "lungeAvgTimePrey": 0
+    }
+  },
+  {
+    "run": 1,
+    "summary": {
+      "doneReason": "extinction",
+      "steps": 11779,
+      "finalPrey": 0,
+      "finalPred": 7,
+      "meanPreyEnergy": 184.58517305494348,
+      "meanPredEnergy": 175.02825576660373,
+      "totalPreyBirths": 9,
+      "totalPredBirths": 1,
+      "totalPreyDeaths": 39,
+      "totalPredDeaths": 4,
+      "lungeRatePredPerK": 0,
+      "lungeRatePreyPerK": 0,
+      "lungeAvgTimePred": 0,
+      "lungeAvgTimePrey": 0
+    }
+  },
+  {
+    "run": 2,
+    "summary": {
+      "doneReason": "time_limit",
+      "steps": 20000,
+      "finalPrey": 1,
+      "finalPred": 9,
+      "meanPreyEnergy": 94.85566114170639,
+      "meanPredEnergy": 313.1444009322507,
+      "totalPreyBirths": 346,
+      "totalPredBirths": 1,
+      "totalPreyDeaths": 375,
+      "totalPredDeaths": 2,
+      "lungeRatePredPerK": 0,
+      "lungeRatePreyPerK": 0,
+      "lungeAvgTimePred": 0,
+      "lungeAvgTimePrey": 0
+    }
+  },
+  {
+    "run": 3,
+    "summary": {
+      "doneReason": "time_limit",
+      "steps": 20000,
+      "finalPrey": 1,
+      "finalPred": 9,
+      "meanPreyEnergy": 129.95232073051642,
+      "meanPredEnergy": 186.99469913120777,
+      "totalPreyBirths": 81,
+      "totalPredBirths": 6,
+      "totalPreyDeaths": 110,
+      "totalPredDeaths": 7,
+      "lungeRatePredPerK": 0,
+      "lungeRatePreyPerK": 0,
+      "lungeAvgTimePred": 0,
+      "lungeAvgTimePrey": 0
+    }
+  },
+  {
+    "run": 4,
+    "summary": {
+      "doneReason": "extinction",
+      "steps": 6663,
+      "finalPrey": 0,
+      "finalPred": 12,
+      "meanPreyEnergy": 96.8451908827798,
+      "meanPredEnergy": 174.45062374045165,
+      "totalPreyBirths": 25,
+      "totalPredBirths": 2,
+      "totalPreyDeaths": 55,
+      "totalPredDeaths": 0,
+      "lungeRatePredPerK": 0,
+      "lungeRatePreyPerK": 0,
+      "lungeAvgTimePred": 0,
+      "lungeAvgTimePrey": 0
+    }
+  },
+  {
+    "run": 5,
+    "summary": {
+      "doneReason": "extinction",
+      "steps": 12490,
+      "finalPrey": 0,
+      "finalPred": 7,
+      "meanPreyEnergy": 212.92122327899048,
+      "meanPredEnergy": 151.3310258213469,
+      "totalPreyBirths": 18,
+      "totalPredBirths": 1,
+      "totalPreyDeaths": 48,
+      "totalPredDeaths": 4,
+      "lungeRatePredPerK": 0,
+      "lungeRatePreyPerK": 0,
+      "lungeAvgTimePred": 0,
+      "lungeAvgTimePrey": 0
+    }
+  },
+  {
+    "run": 6,
+    "summary": {
+      "doneReason": "extinction",
+      "steps": 11636,
+      "finalPrey": 0,
+      "finalPred": 19,
+      "meanPreyEnergy": 90.73437547898992,
+      "meanPredEnergy": 231.25537352010366,
+      "totalPreyBirths": 152,
+      "totalPredBirths": 11,
+      "totalPreyDeaths": 182,
+      "totalPredDeaths": 2,
+      "lungeRatePredPerK": 0,
+      "lungeRatePreyPerK": 0,
+      "lungeAvgTimePred": 0,
+      "lungeAvgTimePrey": 0
+    }
+  },
+  {
+    "run": 7,
+    "summary": {
+      "doneReason": "extinction",
+      "steps": 16282,
+      "finalPrey": 0,
+      "finalPred": 13,
+      "meanPreyEnergy": 147.6858559687461,
+      "meanPredEnergy": 274.6035418007435,
+      "totalPreyBirths": 161,
+      "totalPredBirths": 5,
+      "totalPreyDeaths": 191,
+      "totalPredDeaths": 2,
+      "lungeRatePredPerK": 0,
+      "lungeRatePreyPerK": 0,
+      "lungeAvgTimePred": 0,
+      "lungeAvgTimePrey": 0
+    }
+  },
+  {
+    "run": 8,
+    "summary": {
+      "doneReason": "extinction",
+      "steps": 12764,
+      "finalPrey": 0,
+      "finalPred": 11,
+      "meanPreyEnergy": 152.9738923000228,
+      "meanPredEnergy": 220.72241743324346,
+      "totalPreyBirths": 60,
+      "totalPredBirths": 2,
+      "totalPreyDeaths": 90,
+      "totalPredDeaths": 1,
+      "lungeRatePredPerK": 0,
+      "lungeRatePreyPerK": 0,
+      "lungeAvgTimePred": 0,
+      "lungeAvgTimePrey": 0
+    }
+  },
+  {
+    "run": 9,
+    "summary": {
+      "doneReason": "extinction",
+      "steps": 14935,
+      "finalPrey": 0,
+      "finalPred": 13,
+      "meanPreyEnergy": 77.38268489534556,
+      "meanPredEnergy": 275.1770478586426,
+      "totalPreyBirths": 257,
+      "totalPredBirths": 4,
+      "totalPreyDeaths": 287,
+      "totalPredDeaths": 1,
+      "lungeRatePredPerK": 0,
+      "lungeRatePreyPerK": 0,
+      "lungeAvgTimePred": 0,
+      "lungeAvgTimePrey": 0
+    }
+  }
+]

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecosystem: Predator vs Prey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="main-layout">
+        <div class="canvas-container" id="canvasContainer">
+            <canvas id="gameCanvas"></canvas>
+        </div>
+
+        <div id="sidebar" style="display: flex;">
+            <div id="gameScreen">
+                <div class="sidebar-header">
+                    <h2>SYSTEM STATUS</h2>
+                </div>
+
+                <!-- Stats -->
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <span class="stat-label">PREY</span>
+                        <span class="stat-value prey-color" id="preyCount">0</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-label">PREDATORS</span>
+                        <span class="stat-value predator-color" id="predatorCount">0</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-label">TIME</span>
+                        <span class="stat-value" id="time">0s</span>
+                    </div>
+                </div>
+
+                <!-- Agent Selection -->
+                <div class="agent-panel">
+                    <label>AGENT SELECTION</label>
+                    <div class="agent-list-group">
+                        <div class="agent-list-title prey-color">PREY</div>
+                        <div id="preyAgentList" class="agent-list"></div>
+                    </div>
+                    <div class="agent-list-group">
+                        <div class="agent-list-title predator-color">PREDATORS</div>
+                        <div id="predatorAgentList" class="agent-list"></div>
+                    </div>
+                </div>
+
+                <!-- Energy Bars -->
+                <div class="energy-section">
+                    <!-- Average Energy -->
+                    <div class="energy-group">
+                        <div style="display: flex; justify-content: space-between;">
+                            <label>AVG PREY ENERGY</label>
+                            <span id="preyAvgEnergyVal" style="font-size: 10px; color: #888;">0%</span>
+                        </div>
+                        <div class="energy-bar">
+                            <div id="preyAvgEnergyBarFill" class="fill prey"></div>
+                            <div id="preyReproductionThreshold" class="threshold-line" title="Reproduction Threshold"></div>
+                        </div>
+                        <div style="text-align: right; margin-top: 2px;">
+                            <span style="font-size: 10px; color: #666;">VAR: <span id="preyEnergyVariance" style="color: #00f0ff;">0.00</span></span>
+                        </div>
+                    </div>
+                    <div class="energy-group">
+                        <div style="display: flex; justify-content: space-between;">
+                            <label>AVG PREDATOR ENERGY</label>
+                            <span id="predatorAvgEnergyVal" style="font-size: 10px; color: #888;">0%</span>
+                        </div>
+                        <div class="energy-bar">
+                            <div id="predatorAvgEnergyBarFill" class="fill predator"></div>
+                            <div id="predatorReproductionThreshold" class="threshold-line" title="Reproduction Threshold"></div>
+                        </div>
+                        <div style="text-align: right; margin-top: 2px;">
+                            <span style="font-size: 10px; color: #666;">VAR: <span id="predatorEnergyVariance" style="color: #ff0000;">0.00</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Total Energy Chart -->
+                    <div style="margin-top: 15px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 10px;">
+                        <label style="display: block; margin-bottom: 5px;">TOTAL ENERGY HISTORY</label>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 5px; font-size: 11px; font-family: 'Roboto Mono', monospace;">
+                            <span style="color: #00f0ff;">PREY: <span id="preyTotalEnergyVal">0</span></span>
+                            <span style="color: #ff0000;">PRED: <span id="predatorTotalEnergyVal">0</span></span>
+                        </div>
+                        <canvas id="energyChart" style="width: 100%; height: 120px; background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); border-radius: 4px;"></canvas>
+                    </div>
+
+                    <!-- Brain Controls -->
+                    <div class="brain-controls" style="margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                            <label style="color: var(--accent-primary); font-family: var(--font-display); font-size: 0.9rem; letter-spacing: 1px; margin-bottom: 0;">AGENT INTELLIGENCE</label>
+                            <div style="display: flex; align-items: center; gap: 5px;">
+                                <input type="checkbox" id="useDefaultWeights" checked style="cursor: pointer;">
+                                <label for="useDefaultWeights" style="font-size: 0.55rem; color: var(--text-dim); cursor: pointer; margin-bottom: 0; text-transform: uppercase;">USE MODEL WEIGHTS AT DEFAULT LOCATION</label>
+                            </div>
+                        </div>
+                        
+                        <div class="brain-toggle-group" style="display: flex; flex-direction: column; gap: 15px;">
+                            <!-- Prey Brain -->
+                            <div style="display: flex; align-items: center; justify-content: space-between;">
+                                <div style="display: flex; flex-direction: column;">
+                                    <span style="font-size: 0.8rem; color: var(--prey-color);">PREY BRAIN</span>
+                                    <span id="preyBrainStatus" style="font-size: 0.6rem; color: var(--text-dim);">MODE: EXPLORATION</span>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" id="preyBrainToggle">
+                                    <span class="slider prey"></span>
+                                </label>
+                                <input type="file" id="preyWeightInput" accept=".json" style="display: none;">
+                            </div>
+
+                            <!-- Predator Brain -->
+                            <div style="display: flex; align-items: center; justify-content: space-between;">
+                                <div style="display: flex; flex-direction: column;">
+                                    <span style="font-size: 0.8rem; color: var(--predator-color);">PREDATOR BRAIN</span>
+                                    <span id="predatorBrainStatus" style="font-size: 0.6rem; color: var(--text-dim);">MODE: EXPLORATION</span>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" id="predatorBrainToggle">
+                                    <span class="slider predator"></span>
+                                </label>
+                                <input type="file" id="predatorWeightInput" accept=".json" style="display: none;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controls removed -->
+
+                <div class="action-buttons">
+                    <button id="pauseBtn" class="hud-btn">PAUSE</button>
+                    <button id="resetBtn" class="hud-btn warning">RESET</button>
+                </div>
+                
+                <!-- Test Controls -->
+                <div class="test-controls" style="margin-top: 20px; border-top: 1px solid #333; padding-top: 10px;">
+                    <label style="color: #888; font-size: 12px; display: block; margin-bottom: 10px;">TEST CONTROLS</label>
+                    <div style="display: flex; gap: 10px;">
+                        <button id="testLungePreyBtn" class="hud-btn" style="border-color: #00f0ff; color: #00f0ff;">TEST PREY LUNGE</button>
+                        <button id="testLungePredatorBtn" class="hud-btn" style="border-color: #ff0000; color: #ff0000;">TEST PRED LUNGE</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- External Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/neataptic@1.4.7/dist/neataptic.min.js"></script>
+
+    <!-- JS entry -->
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
